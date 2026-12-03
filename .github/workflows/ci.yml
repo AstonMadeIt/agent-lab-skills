@@ -1,0 +1,19 @@
+name: skills-ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate skills (format, sections, provenance, secrets)
+        run: python3 bin/skillctl.py validate
+      - name: Lock matches canonical skills (R28)
+        run: python3 bin/skillctl.py drift --lock-only
+      - name: skillctl tests
+        run: python3 -m unittest discover -s tests -v

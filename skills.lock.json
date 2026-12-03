@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-03T04:11:30+00:00",
+  "skills": {
+    "agent-fleet-ops": {
+      "sha256": "1eef5ee1f19bf26dda165761da959733d019708a638576f6ed7b1b7df206881d",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "alarm-hygiene": {
+      "sha256": "5e195b185cbbda0f4bfd1c827b4038df520b67d1c1bc728746c746e8d2a7cb0e",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "aws-twin": {
+      "sha256": "cb34a5ec8300d9848b628a8f24c2d3894a92129f499817dc7c8efdd8a3fd4664",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "bot-onboarding": {
+      "sha256": "527532fe61da441bfffcbaebc48f769ff838831e55518c8d7bcee8419b8d19ae",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "conformed-race-model": {
+      "sha256": "e0a6dcd93807b5c3048cf70164a5b1ac3657d426ec93ac98a0b00923f5bb0e3c",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "crew-maintenance": {
+      "sha256": "6dc93bee87acb9c4b6183cddfdf44994929c85ef6f0ed961d2f37976eef8e004",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "csv-to-parquet-ingest": {
+      "sha256": "ed5f7fe2b0a3e8a7c0d87570db9d0c02e5e215f0015502121688053bd9535bf3",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "evidence-based-status": {
+      "sha256": "9d6bbf88f1481d8b6e21a3f6bb17c855e3a820902a367323d335ac4d9ddaebee",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "explain-dont-compute": {
+      "sha256": "5127ed33f171c21000882b64e423994aa31361dd125e3d32b455b99e20d1e6bd",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "forecast-bakeoff": {
+      "sha256": "47f0578fc8f342538f0c65a002c46c869e3b2d5240c2c5b2d4bc26b05a3f97e6",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "git-workflow": {
+      "sha256": "6af4d5c0fbac8f1cdd9c44877522943e2e623e842677f606e40ec72eddf961c9",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "gold-only-answers": {
+      "sha256": "85c2479d60dd46bf1aff884d4c5db158515dfdfb4dd43cd785ce0cfe4ffd0c10",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "governor-rules": {
+      "sha256": "702c47d942e1f82713575f909c9aab002d567ce73e766c8ce0b1533af30ea74e",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "independent-audit": {
+      "sha256": "b8525c0d92a15d5432ab335716a97a85dfcbc060a86d37f4aa90e1ba6b77a4fe",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "lab-foundation": {
+      "sha256": "7fbe68adf68a755e6d632d3fc1d488d0af346b93f598b04c3da3ebd6eb92e3e8",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "neutral-copy-lint": {
+      "sha256": "9f5f2d0d80f721ce4f8816ec77c6978469363f192463925cfda3e335e864e1a8",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "period-freeze": {
+      "sha256": "d483d58cdde396e2afc6c2fcb97e78d933579313f0c3c9d6e45e9ba95b06eb51",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "point-in-time-features": {
+      "sha256": "ce02971de34f3223b3fca1a28939e6c21073b0139386f47d0ea84b8a81a03e41",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "publish-from-gold": {
+      "sha256": "cc8c5dafcbb65d0e3bbba79af48a9ac2b886476b4f4327d093e66e36d1d0d405",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "scheduled-job-go-live": {
+      "sha256": "9480bcb0fab75a305e8371ed1fe0b57100e2e3918ed1e92b9657eafa7b16a5ae",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "signal-triage": {
+      "sha256": "cc9c16e9be849e09637788f6b4887693d367aee88c0d81e81486e7829153f41c",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "skill-authoring": {
+      "sha256": "5c756609fe14ab5665eb3809f6249a8288004b38c97f64462a95241e016e5aa7",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "snapshot-and-restatement": {
+      "sha256": "8160081f3d6c8dd9dedca4501cc5dba7390ab47eebcd2855a383a6d661efe130",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "t3code-cockpit": {
+      "sha256": "d0fa307c138036bd7ed2ce561b7340df992e4c8344e868185c49e8f1bac20f20",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "vault-ops": {
+      "sha256": "c236fcd9d97cb8d9d81e468e25df1d461748374c1eb4e9fc59d0074802409911",
+      "files": 1,
+      "version": "0.1.0"
+    },
+    "versioned-geography": {
+      "sha256": "28977d705ebb354f9b98765cc0eb0c6fbd42d57641843733ef4527302cc521a0",
+      "files": 1,
+      "version": "0.1.0"
+    }
+  }
+}

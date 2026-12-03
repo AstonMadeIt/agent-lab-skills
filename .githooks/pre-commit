@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# agent-lab-skills pre-commit: validate every skill and scan for secrets.
+# Installed by bootstrap.sh via `git config core.hooksPath .githooks`. Do not bypass with --no-verify.
+set -eu
+python3 bin/skillctl.py validate

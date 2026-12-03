@@ -1,0 +1,34 @@
+{
+  "owners": ["owner"],
+  "_owners_note": "Replace 'owner' with your handle. Only these names can be passed to `skillctl promote --approved-by`.",
+  "targets": [
+    {
+      "name": "agent-lab-project",
+      "path": "../agent-lab/.agents/skills",
+      "mode": "dir",
+      "enabled": true,
+      "note": "Project-level agent-compatible dir. OpenCode (V1 and V2) and Claude-compatible harnesses discover .agents/skills/<name>/SKILL.md here. Gitignored in agent-lab."
+    },
+    {
+      "name": "hermes",
+      "path": "~/.hermes/skills/agent-lab",
+      "mode": "dir",
+      "enabled": false,
+      "note": "Hermes installed-skills dir, linked as one category folder. Verify against current Hermes skills docs before enabling; use $HERMES_HOME/skills if you run profiles with separate homes."
+    },
+    {
+      "name": "opencode-global",
+      "path": "~/.config/opencode/skills",
+      "mode": "each",
+      "enabled": false,
+      "note": "Only if you want these skills in every OpenCode project. Leave off while agent-lab-project is on, because skill names must be unique across locations."
+    },
+    {
+      "name": "claude-global",
+      "path": "~/.claude/skills",
+      "mode": "each",
+      "enabled": false,
+      "note": "Claude Code global skills. Same uniqueness caveat."
+    }
+  ]
+}
