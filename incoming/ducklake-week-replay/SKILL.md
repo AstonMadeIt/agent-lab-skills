@@ -1,11 +1,11 @@
 ---
 name: ducklake-week-replay
-description: "Use when proving a local score correction and a deterministic retry across DuckLake snapshots."
+description: "Use when proving a local score correction with a fresh DuckLake catalog per run, so snapshot 1 is this run's baseline rather than a leftover retry."
 license: MIT
 compatibility: "opencode, hermes, claude-code, grok-build"
 metadata:
   author: OpenCode
-  model: openai/gpt-6.2-astra
+  model: xai/grok-4.7
   created: 2026-12-02
   status: draft
   version: 0.1.0
@@ -28,18 +28,18 @@ This does not prove production object lock, distributed writer isolation or sche
 ## Procedure
 
 1. Hash the source and fixture separately. Stage only the named week; assert game grain and completeness before the first commit.
-2. Use a dedicated DuckLake catalog and data directory. Commit the baseline, then the conditional correction separately. Retain both snapshot IDs.
-3. Reopen the catalog; query both IDs with `AT (VERSION => n)`. Compare every projected field by game ID. Report adds, removes, amendments, reprices and unchanged games alongside both totals.
-4. Export in game-ID order. Read each Parquet file back with DuckDB, record hashes and row counts, then repeat from the same pinned inputs.
+2. Attach a new DuckLake catalog for every invocation. Snapshot 0 is the empty attach. Require snapshot 1 to be this baseline, then commit the correction as snapshot 2. Dropping a table does not reset snapshot IDs.
+3. Query both IDs with `AT (VERSION => n)`. Compare every field by game ID. A schema change is an amendment, not a reprice. Report adds, removes, amendments, reprices, unchanged games, and both totals. Leave the total blank if any score is null.
+4. Mark a synthetic value in the exported row. Export in game-ID order, read the Parquet back with DuckDB, and record hashes only from a clean worktree. Repeat on a second fresh catalog and compare output hashes, not receipt hashes.
 
 ## Gotchas
 
-A DuckDB catalog file without its DuckLake data files is not a backup. Receipt timestamps can differ on retry; compare output hashes, not hashes of receipts. A missing Parquet reader means unverified, never zero.
+A catalog file without its data files is not a backup. A reused catalog can make a retry look like the first snapshot. A dirty worktree must not inherit a clean commit SHA. A missing Parquet reader means unverified, never zero.
 
 ## Acceptance
 
-- `Week.test_retry_reopens_catalog_and_reproduces_exports` reproduces both exports and the report after reopening the catalog. The fixture changes exactly one game; 15 stay identical.
-- Verify both `nfl-week-slice` receipts under `agent-lab/receipts/rehearsal/`.
+- `Week.test_two_fresh_catalogs_reproduce_and_time_travel_holds` reproduces the exports from two fresh catalogs and reads snapshot 1 and snapshot 2 back. The fixture changes exactly one game; 15 stay identical.
+- The two `nfl-week-slice` receipts under `agent-lab/receipts/rehearsal/` record DuckDB 2.0.1, DuckLake catalog 1.1, extension `08089b16dc`, and a clean git SHA.
 
 ## Commands
 
