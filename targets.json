@@ -1,5 +1,5 @@
 {
-  "owners": ["owner"],
+  "owners": ["AstonMadeIt"],
   "_owners_note": "Replace 'owner' with your handle. Only these names can be passed to `skillctl promote --approved-by`.",
   "targets": [
     {
